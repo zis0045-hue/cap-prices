@@ -1,134 +1,118 @@
 {
-  "updated": "2026-12-04T10:35:44.068325Z",
+  "updated": "2026-12-04T15:26:48.517411Z",
   "fx": {
-    "USDKRW": 1321.67
+    "USDKRW": 1318.43
   },
   "data": [
     {
       "ticker": "GEV",
-      "price": 841.39,
-      "prevClose": 819.28,
-      "date": "2026-12-03",
+      "price": 773.28,
+      "prevClose": 841.39,
+      "date": "2026-12-04",
       "currency": "USD"
     },
     {
       "ticker": "CRDO",
-      "price": 113.55,
-      "prevClose": 113.02,
-      "date": "2026-12-03",
+      "price": 101.15,
+      "prevClose": 113.55,
+      "date": "2026-12-04",
       "currency": "USD"
     },
     {
       "ticker": "AVGO",
-      "price": 344.08,
-      "prevClose": 340.36,
-      "date": "2026-12-03",
+      "price": 313.37,
+      "prevClose": 344.08,
+      "date": "2026-12-04",
       "currency": "USD"
     },
     {
       "ticker": "DELL",
-      "price": 376.18,
-      "prevClose": 357.15,
-      "date": "2026-12-03",
+      "price": 351.88,
+      "prevClose": 376.18,
+      "date": "2026-12-04",
       "currency": "USD"
     },
     {
       "ticker": "BE",
-      "price": 227.18,
-      "prevClose": 225.79,
-      "date": "2026-12-03",
+      "price": 209.41,
+      "prevClose": 227.18,
+      "date": "2026-12-04",
       "currency": "USD"
     },
     {
       "ticker": "KOP",
-      "price": 31.85,
-      "prevClose": 31.77,
-      "date": "2026-12-03",
+      "price": 32.03,
+      "prevClose": 31.85,
+      "date": "2026-12-04",
       "currency": "USD"
     },
     {
       "ticker": "VMI",
-      "price": 442.35,
-      "prevClose": 436.71,
-      "date": "2026-12-03",
+      "price": 431.99,
+      "prevClose": 442.35,
+      "date": "2026-12-04",
       "currency": "USD"
     },
     {
       "ticker": "ON",
-      "price": 71.55,
-      "prevClose": 69.76,
-      "date": "2026-12-03",
+      "price": 66.73,
+      "prevClose": 71.55,
+      "date": "2026-12-04",
       "currency": "USD"
     },
     {
       "ticker": "COHR",
-      "price": 270.04,
-      "prevClose": 260.64,
-      "date": "2026-12-03",
+      "price": 239.39,
+      "prevClose": 270.04,
+      "date": "2026-12-04",
       "currency": "USD"
     },
     {
       "ticker": "SJ",
-      "price": 68.67,
-      "prevClose": 69.81,
-      "date": "2026-12-03",
+      "price": 69.16,
+      "prevClose": 68.67,
+      "date": "2026-12-04",
       "currency": "CAD"
     },
     {
       "ticker": "010060",
-      "price": 195300,
-      "prevClose": 209500,
-      "date": "2026-12-04",
-      "currency": "KRW"
+      "price": null,
+      "err": "cannot convert float NaN to integer"
     },
     {
       "ticker": "004020",
-      "price": 26850,
-      "prevClose": 27800,
-      "date": "2026-12-04",
-      "currency": "KRW"
+      "price": null,
+      "err": "cannot convert float NaN to integer"
     },
     {
       "ticker": "000660",
-      "price": 1253000,
-      "prevClose": 1337000,
-      "date": "2026-12-04",
-      "currency": "KRW"
+      "price": null,
+      "err": "cannot convert float NaN to integer"
     },
     {
       "ticker": "005930",
-      "price": 188800,
-      "prevClose": 201000,
-      "date": "2026-12-04",
-      "currency": "KRW"
+      "price": null,
+      "err": "cannot convert float NaN to integer"
     },
     {
       "ticker": "017670",
-      "price": 70200,
-      "prevClose": 71100,
-      "date": "2026-12-04",
-      "currency": "KRW"
+      "price": null,
+      "err": "cannot convert float NaN to integer"
     },
     {
       "ticker": "487240",
-      "price": 27280,
-      "prevClose": 30105,
-      "date": "2026-12-04",
-      "currency": "KRW"
+      "price": null,
+      "err": "cannot convert float NaN to integer"
     },
     {
       "ticker": "329180",
-      "price": 253500,
-      "prevClose": 272500,
-      "date": "2026-12-04",
-      "currency": "KRW"
+      "price": null,
+      "err": "cannot convert float NaN to integer"
     },
     {
       "ticker": "009150",
-      "price": 965000,
-      "prevClose": 1060000,
-      "date": "2026-12-04",
-      "currency": "KRW"
+      "price": null,
+      "err": "cannot convert float NaN to integer"
     }
   ]
 }
