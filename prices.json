@@ -1,133 +1,133 @@
 {
-  "updated": "2026-12-08T19:08:58.726570Z",
+  "updated": "2026-12-09T05:28:20.690675Z",
   "fx": {
-    "USDKRW": 1319.13
+    "USDKRW": 1318.39
   },
   "data": [
     {
       "ticker": "GEV",
-      "price": 731.67,
+      "price": 739.55,
       "prevClose": 731.42,
       "date": "2026-12-08",
       "currency": "USD"
     },
     {
       "ticker": "CRDO",
-      "price": 91.57,
+      "price": 90.85,
       "prevClose": 94.99,
       "date": "2026-12-08",
       "currency": "USD"
     },
     {
       "ticker": "AVGO",
-      "price": 309.0,
+      "price": 312.04,
       "prevClose": 310.22,
       "date": "2026-12-08",
       "currency": "USD"
     },
     {
       "ticker": "DELL",
-      "price": 342.65,
+      "price": 341.99,
       "prevClose": 334.14,
       "date": "2026-12-08",
       "currency": "USD"
     },
     {
       "ticker": "BE",
-      "price": 188.6,
+      "price": 188.74,
       "prevClose": 195.27,
       "date": "2026-12-08",
       "currency": "USD"
     },
     {
       "ticker": "KOP",
-      "price": 31.81,
+      "price": 31.5,
       "prevClose": 32.13,
       "date": "2026-12-08",
       "currency": "USD"
     },
     {
       "ticker": "VMI",
-      "price": 413.02,
+      "price": 414.1,
       "prevClose": 414.21,
       "date": "2026-12-08",
       "currency": "USD"
     },
     {
       "ticker": "ON",
-      "price": 62.17,
+      "price": 62.22,
       "prevClose": 63.94,
       "date": "2026-12-08",
       "currency": "USD"
     },
     {
       "ticker": "COHR",
-      "price": 232.26,
+      "price": 230.5,
       "prevClose": 238.95,
       "date": "2026-12-08",
       "currency": "USD"
     },
     {
       "ticker": "SJ",
-      "price": 66.73,
+      "price": 66.52,
       "prevClose": 67.27,
       "date": "2026-12-08",
       "currency": "CAD"
     },
     {
       "ticker": "010060",
-      "price": 180100,
-      "prevClose": 195300,
-      "date": "2026-12-07",
+      "price": 181900,
+      "prevClose": 184900,
+      "date": "2026-12-09",
       "currency": "KRW"
     },
     {
       "ticker": "004020",
-      "price": 28150,
-      "prevClose": 26850,
-      "date": "2026-12-07",
+      "price": 31300,
+      "prevClose": 31600,
+      "date": "2026-12-09",
       "currency": "KRW"
     },
     {
       "ticker": "000660",
-      "price": 1234000,
-      "prevClose": 1253000,
-      "date": "2026-12-07",
+      "price": 1243000,
+      "prevClose": 1270000,
+      "date": "2026-12-09",
       "currency": "KRW"
     },
     {
       "ticker": "005930",
-      "price": 185500,
-      "prevClose": 188800,
-      "date": "2026-12-07",
+      "price": 181900,
+      "prevClose": 187000,
+      "date": "2026-12-09",
       "currency": "KRW"
     },
     {
       "ticker": "017670",
-      "price": 72100,
-      "prevClose": 70200,
-      "date": "2026-12-07",
+      "price": 71100,
+      "prevClose": 72400,
+      "date": "2026-12-09",
       "currency": "KRW"
     },
     {
       "ticker": "487240",
-      "price": 27925,
-      "prevClose": 27610,
-      "date": "2026-12-08",
+      "price": 27120,
+      "prevClose": 27925,
+      "date": "2026-12-09",
       "currency": "KRW"
     },
     {
       "ticker": "329180",
-      "price": 252000,
-      "prevClose": 253500,
-      "date": "2026-12-07",
+      "price": 263500,
+      "prevClose": 260500,
+      "date": "2026-12-09",
       "currency": "KRW"
     },
     {
       "ticker": "009150",
-      "price": 959000,
-      "prevClose": 965000,
-      "date": "2026-12-07",
+      "price": 947000,
+      "prevClose": 968000,
+      "date": "2026-12-09",
       "currency": "KRW"
     }
   ]
