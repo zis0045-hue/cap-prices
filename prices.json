@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-10T09:20:47.190308Z",
+  "updated": "2026-12-10T23:37:09.299111Z",
   "fx": {
-    "USDKRW": 1320.88
+    "USDKRW": 1327.98
   },
   "data": [
     {
       "ticker": "GEV",
-      "price": 741.49,
-      "prevClose": 739.55,
-      "date": "2026-12-09",
+      "price": 691.76,
+      "prevClose": 741.49,
+      "date": "2026-12-10",
       "currency": "USD"
     },
     {
       "ticker": "CRDO",
-      "price": 94.24,
-      "prevClose": 90.85,
-      "date": "2026-12-09",
+      "price": 86.78,
+      "prevClose": 94.24,
+      "date": "2026-12-10",
       "currency": "USD"
     },
     {
       "ticker": "AVGO",
-      "price": 316.37,
-      "prevClose": 312.04,
-      "date": "2026-12-09",
+      "price": 322.66,
+      "prevClose": 316.37,
+      "date": "2026-12-10",
       "currency": "USD"
     },
     {
       "ticker": "DELL",
-      "price": 354.01,
-      "prevClose": 341.99,
-      "date": "2026-12-09",
+      "price": 329.99,
+      "prevClose": 354.01,
+      "date": "2026-12-10",
       "currency": "USD"
     },
     {
       "ticker": "BE",
-      "price": 193.59,
-      "prevClose": 188.74,
-      "date": "2026-12-09",
+      "price": 180.31,
+      "prevClose": 193.59,
+      "date": "2026-12-10",
       "currency": "USD"
     },
     {
       "ticker": "KOP",
-      "price": 31.8,
-      "prevClose": 31.5,
-      "date": "2026-12-09",
+      "price": 29.93,
+      "prevClose": 31.8,
+      "date": "2026-12-10",
       "currency": "USD"
     },
     {
       "ticker": "VMI",
-      "price": 419.92,
-      "prevClose": 414.1,
-      "date": "2026-12-09",
+      "price": 398.77,
+      "prevClose": 419.92,
+      "date": "2026-12-10",
       "currency": "USD"
     },
     {
       "ticker": "ON",
-      "price": 64.49,
-      "prevClose": 62.22,
-      "date": "2026-12-09",
+      "price": 61.67,
+      "prevClose": 64.49,
+      "date": "2026-12-10",
       "currency": "USD"
     },
     {
       "ticker": "COHR",
-      "price": 240.76,
-      "prevClose": 230.5,
-      "date": "2026-12-09",
+      "price": 239.19,
+      "prevClose": 240.76,
+      "date": "2026-12-10",
       "currency": "USD"
     },
     {
       "ticker": "SJ",
-      "price": 66.19,
-      "prevClose": 66.52,
-      "date": "2026-12-09",
+      "price": 64.27,
+      "prevClose": 66.19,
+      "date": "2026-12-10",
       "currency": "CAD"
     },
     {
