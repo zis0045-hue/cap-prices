@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-24T14:29:09.565378Z",
+  "updated": "2026-12-25T01:12:17.253804Z",
   "fx": {
-    "USDKRW": 1333.61
+    "USDKRW": 1332.99
   },
   "data": [
     {
       "ticker": "GEV",
-      "price": 814.77,
-      "prevClose": 799.2,
-      "date": "2026-12-23",
+      "price": NaN,
+      "prevClose": 814.77,
+      "date": "2026-12-24",
       "currency": "USD"
     },
     {
       "ticker": "CRDO",
-      "price": 96.99,
-      "prevClose": 93.31,
-      "date": "2026-12-23",
+      "price": NaN,
+      "prevClose": 96.99,
+      "date": "2026-12-24",
       "currency": "USD"
     },
     {
       "ticker": "AVGO",
-      "price": 399.65,
-      "prevClose": 388.94,
-      "date": "2026-12-23",
+      "price": NaN,
+      "prevClose": 399.65,
+      "date": "2026-12-24",
       "currency": "USD"
     },
     {
       "ticker": "DELL",
-      "price": 360.77,
-      "prevClose": 348.72,
-      "date": "2026-12-23",
+      "price": NaN,
+      "prevClose": 360.77,
+      "date": "2026-12-24",
       "currency": "USD"
     },
     {
       "ticker": "BE",
-      "price": 217.51,
-      "prevClose": 207.01,
-      "date": "2026-12-23",
+      "price": NaN,
+      "prevClose": 217.51,
+      "date": "2026-12-24",
       "currency": "USD"
     },
     {
       "ticker": "KOP",
-      "price": 30.8,
-      "prevClose": 30.4,
-      "date": "2026-12-23",
+      "price": NaN,
+      "prevClose": 30.8,
+      "date": "2026-12-24",
       "currency": "USD"
     },
     {
       "ticker": "VMI",
-      "price": 412.17,
-      "prevClose": 404.92,
-      "date": "2026-12-23",
+      "price": NaN,
+      "prevClose": 412.17,
+      "date": "2026-12-24",
       "currency": "USD"
     },
     {
       "ticker": "ON",
-      "price": 69.32,
-      "prevClose": 68.06,
-      "date": "2026-12-23",
+      "price": NaN,
+      "prevClose": 69.32,
+      "date": "2026-12-24",
       "currency": "USD"
     },
     {
       "ticker": "COHR",
-      "price": 261.73,
-      "prevClose": 248.63,
-      "date": "2026-12-23",
+      "price": NaN,
+      "prevClose": 261.73,
+      "date": "2026-12-24",
       "currency": "USD"
     },
     {
       "ticker": "SJ",
-      "price": 66.06,
-      "prevClose": 65.66,
-      "date": "2026-12-23",
+      "price": 66.72,
+      "prevClose": 66.06,
+      "date": "2026-12-24",
       "currency": "CAD"
     },
     {
