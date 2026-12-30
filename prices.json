@@ -1,118 +1,134 @@
 {
-  "updated": "2026-12-29T15:29:38.580793Z",
+  "updated": "2026-12-30T01:49:37.853466Z",
   "fx": {
-    "USDKRW": 1331.25
+    "USDKRW": 1336.2
   },
   "data": [
     {
       "ticker": "GEV",
-      "price": 815.38,
+      "price": NaN,
       "prevClose": 816.09,
       "date": "2026-12-29",
       "currency": "USD"
     },
     {
       "ticker": "CRDO",
-      "price": 90.19,
+      "price": NaN,
       "prevClose": 93.34,
       "date": "2026-12-29",
       "currency": "USD"
     },
     {
       "ticker": "AVGO",
-      "price": 404.96,
+      "price": NaN,
       "prevClose": 404.12,
       "date": "2026-12-29",
       "currency": "USD"
     },
     {
       "ticker": "DELL",
-      "price": 360.89,
+      "price": NaN,
       "prevClose": 357.63,
       "date": "2026-12-29",
       "currency": "USD"
     },
     {
       "ticker": "BE",
-      "price": 217.2,
+      "price": NaN,
       "prevClose": 214.14,
       "date": "2026-12-29",
       "currency": "USD"
     },
     {
       "ticker": "KOP",
-      "price": 30.7,
+      "price": NaN,
       "prevClose": 30.59,
       "date": "2026-12-29",
       "currency": "USD"
     },
     {
       "ticker": "VMI",
-      "price": 411.08,
+      "price": NaN,
       "prevClose": 415.28,
       "date": "2026-12-29",
       "currency": "USD"
     },
     {
       "ticker": "ON",
-      "price": 68.33,
+      "price": NaN,
       "prevClose": 69.19,
       "date": "2026-12-29",
       "currency": "USD"
     },
     {
       "ticker": "COHR",
-      "price": 251.82,
+      "price": NaN,
       "prevClose": 252.0,
       "date": "2026-12-29",
       "currency": "USD"
     },
     {
       "ticker": "SJ",
-      "price": 66.84,
+      "price": 67.07,
       "prevClose": 66.72,
       "date": "2026-12-29",
       "currency": "CAD"
     },
     {
       "ticker": "010060",
-      "price": null,
-      "err": "cannot convert float NaN to integer"
+      "price": 235500,
+      "prevClose": 234000,
+      "date": "2026-12-30",
+      "currency": "KRW"
     },
     {
       "ticker": "004020",
-      "price": null,
-      "err": "cannot convert float NaN to integer"
+      "price": 32550,
+      "prevClose": 31750,
+      "date": "2026-12-30",
+      "currency": "KRW"
     },
     {
       "ticker": "000660",
-      "price": null,
-      "err": "cannot convert float NaN to integer"
+      "price": 1114000,
+      "prevClose": 1157000,
+      "date": "2026-12-30",
+      "currency": "KRW"
     },
     {
       "ticker": "005930",
-      "price": null,
-      "err": "cannot convert float NaN to integer"
+      "price": 175800,
+      "prevClose": 181100,
+      "date": "2026-12-30",
+      "currency": "KRW"
     },
     {
       "ticker": "017670",
-      "price": null,
-      "err": "cannot convert float NaN to integer"
+      "price": 74800,
+      "prevClose": 74500,
+      "date": "2026-12-30",
+      "currency": "KRW"
     },
     {
       "ticker": "487240",
-      "price": null,
-      "err": "cannot convert float NaN to integer"
+      "price": 28300,
+      "prevClose": 28795,
+      "date": "2026-12-30",
+      "currency": "KRW"
     },
     {
       "ticker": "329180",
-      "price": null,
-      "err": "cannot convert float NaN to integer"
+      "price": 282000,
+      "prevClose": 283000,
+      "date": "2026-12-30",
+      "currency": "KRW"
     },
     {
       "ticker": "009150",
-      "price": null,
-      "err": "cannot convert float NaN to integer"
+      "price": 876000,
+      "prevClose": 921000,
+      "date": "2026-12-30",
+      "currency": "KRW"
     }
   ]
 }
