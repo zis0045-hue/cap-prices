@@ -1,68 +1,68 @@
 {
-  "updated": "2027-01-01T01:50:49.684116Z",
+  "updated": "2027-01-01T15:26:47.013326Z",
   "fx": {
-    "USDKRW": 1333.61
+    "USDKRW": 1326.8
   },
   "data": [
     {
       "ticker": "GEV",
-      "price": NaN,
+      "price": 796.68,
       "prevClose": 807.05,
       "date": "2026-12-31",
       "currency": "USD"
     },
     {
       "ticker": "CRDO",
-      "price": NaN,
+      "price": 87.68,
       "prevClose": 88.23,
       "date": "2026-12-31",
       "currency": "USD"
     },
     {
       "ticker": "AVGO",
-      "price": NaN,
+      "price": 386.85,
       "prevClose": 393.69,
       "date": "2026-12-31",
       "currency": "USD"
     },
     {
       "ticker": "DELL",
-      "price": NaN,
+      "price": 357.6,
       "prevClose": 359.36,
       "date": "2026-12-31",
       "currency": "USD"
     },
     {
       "ticker": "BE",
-      "price": NaN,
+      "price": 205.54,
       "prevClose": 210.36,
       "date": "2026-12-31",
       "currency": "USD"
     },
     {
       "ticker": "KOP",
-      "price": NaN,
+      "price": 30.06,
       "prevClose": 30.52,
       "date": "2026-12-31",
       "currency": "USD"
     },
     {
       "ticker": "VMI",
-      "price": NaN,
+      "price": 403.12,
       "prevClose": 404.43,
       "date": "2026-12-31",
       "currency": "USD"
     },
     {
       "ticker": "ON",
-      "price": NaN,
+      "price": 65.46,
       "prevClose": 66.52,
       "date": "2026-12-31",
       "currency": "USD"
     },
     {
       "ticker": "COHR",
-      "price": NaN,
+      "price": 239.46,
       "prevClose": 244.52,
       "date": "2026-12-31",
       "currency": "USD"
